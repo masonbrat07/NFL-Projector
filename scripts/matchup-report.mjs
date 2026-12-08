@@ -52,6 +52,16 @@ const wx = game.wx || {}; console.log(`Weather: ${wx.indoor ? 'indoors' : `${Mat
 for (const t of [AWAY, HOME]) { const a = TG[t]; const r = s => `${a.filter(x => x[s] > 0).length}-${a.filter(x => x[s] < 0).length}`;
   console.log(`${t}: ${a.length} games, PF ${f1(stat(t, 'pts', 'off'))} PA ${f1(stat(t, 'pts', 'def'))} | last 4 PF ${f1(stat(t, 'pts', 'off', 4))} PA ${f1(stat(t, 'pts', 'def', 4))} | ATS ${r('ats')} | O/U ${r('ou')} | last 4: ${a.slice(-4).map(x => `${x.opp} ${x.pf}-${x.pa}`).join(', ')}`); }
 
+// score estimate (avg of offense PF season/last 4 and opponent PA season/last 4, ±1 home) and the backtested rules (2025-26)
+const est = (t, o2, h) => (stat(t, 'pts', 'off') + stat(t, 'pts', 'off', 4) + stat(o2, 'pts', 'def') + stat(o2, 'pts', 'def', 4)) / 4 + (h ? 1 : -1);
+const eA = est(AWAY, HOME, 0), eH = est(HOME, AWAY, 1), badWx = !wx.indoor && ((wx.wind ?? 0) >= 15 || (wx.precip ?? 0) >= 2);
+console.log(`Estimate: ${AWAY} ${f1(eA)}, ${HOME} ${f1(eH)}, total ${f1(eA + eH)}${o.ou ? ` vs ${o.ou} (${eA + eH - o.ou > 0 ? '+' : ''}${f1(eA + eH - o.ou)})` : ''}` +
+  (o.ou && Math.abs(eA + eH - o.ou) >= 6 && !badWx ? `  -> TOTAL EDGE: ${eA + eH > o.ou ? 'Over' : 'Under'} (gaps of 6+ hit 61%)` : '') + (badWx ? '  -> bad weather: games went Over only 23% (n=13)' : '') + '  [spread leans: no edge, skip]');
+if (imp) for (const t of [AWAY, HOME]) { const it = imp[t], fav = t === HOME ? -o.hs : o.hs, oppYpc = rank(t === HOME ? AWAY : HOME, 'ypc', 'def');
+  console.log(`  ${t} implied ${f1(it)}: lead-back anytime TD ~${it >= 26 ? 58 : it >= 22 ? 51 : 35}%, QB 2+ pass TDs ~${it >= 24 ? 56 : it >= 20 ? 42 : 27}%` +
+    (it < 20 ? ' -> QB Under 1.5 pass TDs (73% hit)' : '') + (it < 22 ? ' -> skip lead-back TD' : '') +
+    (fav >= 6 ? ` | ${fav}-pt favorite: runs ~+3 more, passes ~-2 vs normal${oppYpc >= 28 ? ' (opp bottom-5 vs run: more so) -> lead back over QB/WR passing Overs' : ''}` : '')); }
+
 // the matchup tables: each offense vs the other defense
 for (const [off, dfn] of [[AWAY, HOME], [HOME, AWAY]]) {
   console.log(`\n${off} offense vs ${dfn} defense            ${off} off (rank) last4    |  ${dfn} allows (rank) last4   | league`);

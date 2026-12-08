@@ -1,0 +1,644 @@
+{
+ "season": 2026,
+ "week": 13,
+ "players": 125,
+ "dnp": 32,
+ "overall": {
+  "n": 125,
+  "mae": 5.329570970252725,
+  "bias": -1.4573988975712855,
+  "normal_mae": 5.674278165636996
+ },
+ "byPos": {
+  "QB": {
+   "n": 28,
+   "mae": 6.292991031676968,
+   "bias": -0.5824948126661927,
+   "normal_mae": 7.23003329917578
+  },
+  "RB": {
+   "n": 36,
+   "mae": 3.9481620510981372,
+   "bias": -0.20829365716648088,
+   "normal_mae": 4.381465061968644
+  },
+  "WR": {
+   "n": 46,
+   "mae": 6.29502201413203,
+   "bias": -3.1049252943880497,
+   "normal_mae": 6.491794025149252
+  },
+  "TE": {
+   "n": 15,
+   "mae": 3.8858517270019304,
+   "bias": -1.0359914827942496,
+   "normal_mae": 3.3659047293310405
+  }
+ },
+ "ou": {
+  "over": [
+   {
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "rec_yds",
+    "normal": 25.17,
+    "proj": 34.2,
+    "actual": 44,
+    "hit": true
+   },
+   {
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "team": "ARI",
+    "opp": "PHI",
+    "stat": "rec_yds",
+    "normal": 26.76,
+    "proj": 35.29,
+    "actual": 114,
+    "hit": true
+   },
+   {
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "team": "GB",
+    "opp": "NO",
+    "stat": "rec_yds",
+    "normal": 27.76,
+    "proj": 35.79,
+    "actual": 17,
+    "hit": false
+   },
+   {
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "team": "WSH",
+    "opp": "TEN",
+    "stat": "rec_yds",
+    "normal": 44.46,
+    "proj": 55.4,
+    "actual": 30,
+    "hit": false
+   },
+   {
+    "name": "Justin Jefferson",
+    "pos": "WR",
+    "team": "MIN",
+    "opp": "CAR",
+    "stat": "rec_yds",
+    "normal": 52.65,
+    "proj": 64.59,
+    "actual": 219,
+    "hit": true
+   },
+   {
+    "name": "Jonah Coleman",
+    "pos": "RB",
+    "team": "DEN",
+    "opp": "MIA",
+    "stat": "rush_yds",
+    "normal": 45.86,
+    "proj": 65.62,
+    "actual": 90,
+    "hit": true
+   },
+   {
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "team": "MIN",
+    "opp": "CAR",
+    "stat": "rush_yds",
+    "normal": 39,
+    "proj": 51.2,
+    "actual": 55,
+    "hit": true
+   },
+   {
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "team": "TB",
+    "opp": "LAC",
+    "stat": "rush_yds",
+    "normal": 82.32,
+    "proj": 97.92,
+    "actual": 85,
+    "hit": true
+   },
+   {
+    "name": "Tyler Allgeier",
+    "pos": "RB",
+    "team": "ARI",
+    "opp": "PHI",
+    "stat": "rush_yds",
+    "normal": 37.24,
+    "proj": 43.68,
+    "actual": 141,
+    "hit": true
+   },
+   {
+    "name": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "team": "WSH",
+    "opp": "TEN",
+    "stat": "rush_yds",
+    "normal": 35.43,
+    "proj": 40.23,
+    "actual": 45,
+    "hit": true
+   },
+   {
+    "name": "Michael Penix Jr.",
+    "pos": "QB",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "pass_yds",
+    "normal": 206.46,
+    "proj": 237.07,
+    "actual": 0,
+    "hit": false
+   },
+   {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "opp": "TB",
+    "stat": "pass_yds",
+    "normal": 180.3,
+    "proj": 191.74,
+    "actual": 189,
+    "hit": true
+   },
+   {
+    "name": "Jayden Daniels",
+    "pos": "QB",
+    "team": "WSH",
+    "opp": "TEN",
+    "stat": "pass_yds",
+    "normal": 218.74,
+    "proj": 230.46,
+    "actual": 0,
+    "hit": false
+   },
+   {
+    "name": "Baker Mayfield",
+    "pos": "QB",
+    "team": "TB",
+    "opp": "LAC",
+    "stat": "pass_yds",
+    "normal": 194.2,
+    "proj": 201.63,
+    "actual": 234,
+    "hit": true
+   },
+   {
+    "name": "Cam Ward",
+    "pos": "QB",
+    "team": "TEN",
+    "opp": "WSH",
+    "stat": "pass_yds",
+    "normal": 214.99,
+    "proj": 221.67,
+    "actual": 285,
+    "hit": true
+   },
+   {
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "team": "MIN",
+    "opp": "CAR",
+    "stat": "tds",
+    "normal": 0.28,
+    "proj": 0.48,
+    "actual": 1,
+    "hit": true
+   },
+   {
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "tds",
+    "normal": 0.32,
+    "proj": 0.51,
+    "actual": 0,
+    "hit": false
+   },
+   {
+    "name": "Jonah Coleman",
+    "pos": "RB",
+    "team": "DEN",
+    "opp": "MIA",
+    "stat": "tds",
+    "normal": 0.91,
+    "proj": 1.3,
+    "actual": 1,
+    "hit": true
+   },
+   {
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "tds",
+    "normal": 0.64,
+    "proj": 0.88,
+    "actual": 0,
+    "hit": false
+   },
+   {
+    "name": "T.J. Hockenson",
+    "pos": "TE",
+    "team": "MIN",
+    "opp": "CAR",
+    "stat": "tds",
+    "normal": 0.32,
+    "proj": 0.43,
+    "actual": 0,
+    "hit": false
+   }
+  ],
+  "under": [
+   {
+    "name": "Darren Waller",
+    "pos": "TE",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "rec_yds",
+    "normal": 27.81,
+    "proj": 21.1,
+    "actual": 31,
+    "hit": false
+   },
+   {
+    "name": "Jalen Coker",
+    "pos": "WR",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "rec_yds",
+    "normal": 49.51,
+    "proj": 39.5,
+    "actual": 10,
+    "hit": true
+   },
+   {
+    "name": "Ja'Marr Chase",
+    "pos": "WR",
+    "team": "CIN",
+    "opp": "CLE",
+    "stat": "rec_yds",
+    "normal": 72.32,
+    "proj": 58.32,
+    "actual": 172,
+    "hit": false
+   },
+   {
+    "name": "Tetairoa McMillan",
+    "pos": "WR",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "rec_yds",
+    "normal": 55.47,
+    "proj": 44.91,
+    "actual": 94,
+    "hit": false
+   },
+   {
+    "name": "Dalton Schultz",
+    "pos": "TE",
+    "team": "HOU",
+    "opp": "PIT",
+    "stat": "rec_yds",
+    "normal": 26.09,
+    "proj": 21.22,
+    "actual": 5,
+    "hit": true
+   },
+   {
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "team": "MIA",
+    "opp": "DEN",
+    "stat": "rush_yds",
+    "normal": 52.23,
+    "proj": 39.39,
+    "actual": 32,
+    "hit": true
+   },
+   {
+    "name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "team": "NE",
+    "opp": "BUF",
+    "stat": "rush_yds",
+    "normal": 41.54,
+    "proj": 31.79,
+    "actual": 92,
+    "hit": false
+   },
+   {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "opp": "TB",
+    "stat": "rush_yds",
+    "normal": 29.23,
+    "proj": 24.08,
+    "actual": 14,
+    "hit": true
+   },
+   {
+    "name": "David Montgomery",
+    "pos": "RB",
+    "team": "HOU",
+    "opp": "PIT",
+    "stat": "rush_yds",
+    "normal": 33.92,
+    "proj": 28.22,
+    "actual": 10,
+    "hit": true
+   },
+   {
+    "name": "Chuba Hubbard",
+    "pos": "RB",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "rush_yds",
+    "normal": 83.3,
+    "proj": 73.22,
+    "actual": 51,
+    "hit": true
+   },
+   {
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "team": "JAX",
+    "opp": "CHI",
+    "stat": "pass_yds",
+    "normal": 269.07,
+    "proj": 208.1,
+    "actual": 149,
+    "hit": true
+   },
+   {
+    "name": "Joe Burrow",
+    "pos": "QB",
+    "team": "CIN",
+    "opp": "CLE",
+    "stat": "pass_yds",
+    "normal": 287.48,
+    "proj": 222.83,
+    "actual": 306,
+    "hit": false
+   },
+   {
+    "name": "Bryce Young",
+    "pos": "QB",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "pass_yds",
+    "normal": 254.11,
+    "proj": 205.93,
+    "actual": 255,
+    "hit": false
+   },
+   {
+    "name": "Brock Purdy",
+    "pos": "QB",
+    "team": "SF",
+    "opp": "NYG",
+    "stat": "pass_yds",
+    "normal": 268.54,
+    "proj": 223.46,
+    "actual": 308,
+    "hit": false
+   },
+   {
+    "name": "C.J. Stroud",
+    "pos": "QB",
+    "team": "HOU",
+    "opp": "PIT",
+    "stat": "pass_yds",
+    "normal": 267.12,
+    "proj": 223.7,
+    "actual": 238,
+    "hit": true
+   },
+   {
+    "name": "Kyle McCord",
+    "pos": "QB",
+    "team": "MIA",
+    "opp": "DEN",
+    "stat": "tds",
+    "normal": 0.32,
+    "proj": 0.17,
+    "actual": 0,
+    "hit": true
+   },
+   {
+    "name": "Joe Burrow",
+    "pos": "QB",
+    "team": "CIN",
+    "opp": "CLE",
+    "stat": "tds",
+    "normal": 0.32,
+    "proj": 0.19,
+    "actual": 0,
+    "hit": true
+   },
+   {
+    "name": "Nico Collins",
+    "pos": "WR",
+    "team": "HOU",
+    "opp": "PIT",
+    "stat": "tds",
+    "normal": 0.53,
+    "proj": 0.32,
+    "actual": 0,
+    "hit": true
+   },
+   {
+    "name": "Darren Waller",
+    "pos": "TE",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "tds",
+    "normal": 0.36,
+    "proj": 0.22,
+    "actual": 1,
+    "hit": false
+   },
+   {
+    "name": "Tetairoa McMillan",
+    "pos": "WR",
+    "team": "CAR",
+    "opp": "MIN",
+    "stat": "tds",
+    "normal": 0.37,
+    "proj": 0.23,
+    "actual": 1,
+    "hit": false
+   }
+  ],
+  "hits": 24,
+  "n": 40
+ },
+ "markets": {
+  "has_archive": false,
+  "props": 0,
+  "model_brier": null,
+  "market_brier": null,
+  "disagreements": 0,
+  "model_right": 0,
+  "list": []
+ },
+ "misses": [
+  {
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "CAR",
+   "proj": 11.4,
+   "actual": 34.4,
+   "err": -23,
+   "why": [
+    "More work: 19 targets vs 9"
+   ]
+  },
+  {
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "team": "DEN",
+   "opp": "MIA",
+   "proj": 6.5,
+   "actual": 27.5,
+   "err": -21,
+   "why": [
+    "+10 pts from TDs",
+    "More work: 8 targets vs 4"
+   ]
+  },
+  {
+   "name": "Rome Odunze",
+   "pos": "WR",
+   "team": "CHI",
+   "opp": "JAX",
+   "proj": 7,
+   "actual": 27.4,
+   "err": -20.4,
+   "why": [
+    "+11 pts from TDs",
+    "More work: 7 targets vs 5"
+   ]
+  },
+  {
+   "name": "Jayden Daniels",
+   "pos": "QB",
+   "team": "WSH",
+   "opp": "TEN",
+   "proj": 19.3,
+   "actual": 0.4,
+   "err": 18.9,
+   "why": [
+    "-7 pts from TDs",
+    "Less work: 4 attempts vs 31"
+   ]
+  },
+  {
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "team": "ATL",
+   "opp": "DET",
+   "proj": 17.9,
+   "actual": 0,
+   "err": 17.9,
+   "why": [
+    "-8 pts from TDs",
+    "Less work: 1 attempt vs 33"
+   ]
+  },
+  {
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "team": "TEN",
+   "opp": "WSH",
+   "proj": 10.5,
+   "actual": 27.7,
+   "err": -17.2,
+   "why": [
+    "Efficiency (yards per play)"
+   ]
+  },
+  {
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "team": "PHI",
+   "opp": "ARI",
+   "proj": 7.2,
+   "actual": 23.3,
+   "err": -16.1,
+   "why": [
+    "+9 pts from TDs"
+   ]
+  },
+  {
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "team": "SF",
+   "opp": "NYG",
+   "proj": 5.2,
+   "actual": 19.4,
+   "err": -14.2,
+   "why": [
+    "More work: 7 targets vs 5"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "team": "JAX",
+   "opp": "CHI",
+   "proj": 14.1,
+   "actual": 13.6,
+   "err": 0.5
+  },
+  {
+   "name": "James Cook III",
+   "pos": "RB",
+   "team": "BUF",
+   "opp": "NE",
+   "proj": 13.9,
+   "actual": 13.3,
+   "err": 0.6
+  },
+  {
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "team": "PHI",
+   "opp": "ARI",
+   "proj": 13.4,
+   "actual": 14,
+   "err": -0.6
+  },
+  {
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "team": "TB",
+   "opp": "LAC",
+   "proj": 18.5,
+   "actual": 19.3,
+   "err": -0.8
+  },
+  {
+   "name": "Trey McBride",
+   "pos": "TE",
+   "team": "ARI",
+   "opp": "PHI",
+   "proj": 11.1,
+   "actual": 11.9,
+   "err": -0.8
+  }
+ ]
+}

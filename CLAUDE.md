@@ -33,9 +33,13 @@ The user sends prop lines (screen recordings/screenshots of a betting app) and a
    Over 27% vs 34% priced); reception and passing-yard Overs beat their prices this season (56% / 60%).
 6. Role changes (starter out for 2+ games) are under-weighted by the model — skip that team's backfield/role props
    unless the market agrees. Big favorites' lead backs are Over candidates, not Under.
-   Game script (2026 wk13): a 6+ pt favorite whose opponent is bottom-5 vs the run leans on the run once ahead
-   (SEA ran 41 times, threw 14, vs DAL) — play its lead back's TD/rush+rec, not stacked QB/WR passing Overs.
-   Lead-back anytime TDs vs bad run defenses went 10/10 in wk13; spread leans 3-6 and rush-yds Overs 0-3 — skip those.
+   Game script: 6+ pt favorites run ~3 more times and pass ~2 fewer than usual (more vs a bottom-5 run defense; SEA ran
+   41, threw 14 vs DAL in wk13) — play the lead back's TD/rush+rec, not stacked QB/WR passing Overs.
+8. Backtested on 2025-26 (matchup-report prints these): the team's implied total drives TDs, not the opponent's
+   rush-TD rank (lead-back TD 47% vs bottom-8 defenses, 45% otherwise). Lead-back anytime TD: 58% at implied 26+,
+   51% at 22-26, 35% under 22 (skip). Starting QB 2+ pass TDs: 27% at implied <20 (Under 1.5 hits 73%), 42% at 20-24,
+   56% at 24+. Bad-weather games went Over 23% (n=13). Totals: only bet a 6+ pt gap between the estimate and the line.
+   Spread leans have no edge (backtest ~50%, wk13 3-7) and rush-yds Overs went 0-3 in wk13 — skip both.
 7. Weather: wind 15+ mph or real precipitation -> cut passing expectations, favor Unders on totals/passing.
 
 ## How the app works (index.html)
