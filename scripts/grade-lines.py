@@ -45,7 +45,7 @@ def verdict(x,side,edge):
     st=x['stat']
     if st in TD: return 'PLAY (TD Under: archive edge)' if side=='Under' and edge>0 else ('skip (TD Overs lose to the price)' if side=='Over' else 'fair')
     if side=='Over': return 'PLAY (model Over: archive edge)' if edge>0 else 'fair'
-    if st=='rush_att': return 'PLAY (rush-att Unders: archive Over 42% vs 49% priced when model says Under)' if edge>0 else 'fair'
+    if st in ('rush_att','rr'): return 'PLAY (rush-att / rush+rec Unders: archive Over 42-43% vs 48-49% priced when model says Under)' if edge>0 else 'fair'
     return 'skip (model Unders on yards/catches/attempts had no edge)'
 rows=[]
 for x in r:

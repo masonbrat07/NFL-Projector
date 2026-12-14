@@ -31,7 +31,8 @@ The user sends prop lines (screen recordings/screenshots of a betting app) and a
 5. Archive split by the model's side (1,659 lines, 2026 wk4-6/11-12): when the model says OVER it beats the price on
    pass yds (70% vs 49% priced), receptions (63% vs 49%), rush yds (58% vs 47%), rec yds (55% vs 47%), rush att (63%);
    when it says UNDER on yards/catches/pass attempts there is no edge (rec-yds Unders 52%, pass-yds Unders 47%) — skip those;
-   the exception is rush attempts (model-Under went Over 42% vs 49% priced, n=69), which overrides the rush-att ban below.
+   the exceptions are rush attempts (model-Under went Over 42% vs 49% priced, n=69) and rush+rec yds (43% vs 48%, n=74),
+   which override the rush-att / rush+rec bans below.
    TD Unders win either way (any TD Over 23% vs 30% priced; pass TDs Over 36% vs 49%). Wk14 Sunday: model-driven
    rec-yds Unders went 2-4 (Nabers, JSN, Likely, Chase lost), model Overs 7-1.
    Known model biases (2026 market archive): it under-rates Overs (~5 pts overall). Do not recommend Unders on receptions,
