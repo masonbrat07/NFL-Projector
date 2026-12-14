@@ -25,10 +25,15 @@ The user sends prop lines (screen recordings/screenshots of a betting app) and a
 2. Run `node scripts/matchup-report.mjs AWAY@HOME` and use it: both offenses and both defenses, season and last 4,
    league ranks, what each defense allows by position (RB rush, QB rush, WR/TE/RB receiving), weather, ATS/O-U trends.
    Mention defensive matchups and trends in the picks unprompted (e.g. a bottom-5 run defense vs a lead back).
-3. Grade lines with the stats model (page `gradeLine`), not the simulators (`scripts/sim-week.mjs` is not used for picks).
+3. Grade lines with `python3 scripts/grade-lines.py LINES_FILE [season week]` (page `gradeLine` + the archive rules below), not the simulators (`scripts/sim-week.mjs` is not used for picks).
    Show blended odds (25% model + 75% market price — best calibrated on 1,335 archived lines) so edges are realistic.
 4. Check each pick against the player's last 10 games and history vs the opponent; drop picks where they disagree.
-5. Known model biases (2026 market archive): it under-rates Overs (~5 pts overall). Do not recommend Unders on receptions,
+5. Archive split by the model's side (1,659 lines, 2026 wk4-6/11-12): when the model says OVER it beats the price on
+   pass yds (70% vs 49% priced), receptions (63% vs 49%), rush yds (58% vs 47%), rec yds (55% vs 47%), rush att (63%);
+   when it says UNDER on yards/catches/attempts there is no edge (rec-yds Unders 52%, pass-yds Unders 47%) — skip those.
+   TD Unders win either way (any TD Over 23% vs 30% priced; pass TDs Over 36% vs 49%). Wk14 Sunday: model-driven
+   rec-yds Unders went 2-4 (Nabers, JSN, Likely, Chase lost), model Overs 7-1.
+   Known model biases (2026 market archive): it under-rates Overs (~5 pts overall). Do not recommend Unders on receptions,
    pass attempts/completions, rush attempts, passing yards or rush+rec yards. TD Unders are a proven edge (TDs went
    Over 27% vs 34% priced); reception and passing-yard Overs beat their prices this season (56% / 60%).
 6. Role changes (starter out for 2+ games) are under-weighted by the model — skip that team's backfield/role props
