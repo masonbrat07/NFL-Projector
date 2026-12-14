@@ -46,6 +46,9 @@ The user sends prop lines (screen recordings/screenshots of a betting app) and a
    rush-TD rank (lead-back TD 47% vs bottom-8 defenses, 45% otherwise). Lead-back anytime TD: 58% at implied 26+,
    51% at 22-26, 35% under 22 (skip). Starting QB 2+ pass TDs: 27% at implied <20 (Under 1.5 hits 73%), 42% at 20-24,
    56% at 24+. Bad-weather games went Over 23% (n=13). Totals: only bet a 6+ pt gap between the estimate and the line.
+   QB pass-TD Unders, live record wk13-14: 9-8. Take them only at implied <20 (2+ TDs 28% in 2026 wk10-14, 25-30% all
+   samples) or 20-22 with a top-8 pass-TD defense AND last-10 under; never at 24+ (63% threw 2+ in wk10-14) and not on
+   QBs who went 2+ in half their last 10. Missing starting CBs on the defense push toward the Over.
    Spread leans have no edge (backtest ~50%, wk13 3-7) and rush-yds Overs went 0-3 in wk13 — skip both.
 7. Weather: wind 15+ mph or real precipitation -> cut passing expectations, favor Unders on totals/passing.
 
