@@ -52,6 +52,9 @@ const wx = game.wx || {}; console.log(`Weather: ${wx.indoor ? 'indoors' : `${Mat
 for (const t of [AWAY, HOME]) { const a = TG[t]; const r = s => `${a.filter(x => x[s] > 0).length}-${a.filter(x => x[s] < 0).length}`;
   console.log(`${t}: ${a.length} games, PF ${f1(stat(t, 'pts', 'off'))} PA ${f1(stat(t, 'pts', 'def'))} | last 4 PF ${f1(stat(t, 'pts', 'off', 4))} PA ${f1(stat(t, 'pts', 'def', 4))} | ATS ${r('ats')} | O/U ${r('ou')} | last 4: ${a.slice(-4).map(x => `${x.opp} ${x.pf}-${x.pa}`).join(', ')}`); }
 
+// head-to-head history (every season in data.json)
+const h2h = d.games.filter(g => g.completed && g.date < game.date && ((g.home === HOME && g.away === AWAY) || (g.home === AWAY && g.away === HOME))).sort((a, b) => a.date < b.date ? -1 : 1);
+console.log(`Head-to-head: ${h2h.length ? h2h.map(g => `${g.season} wk${g.week} ${g.away} ${g.as} @ ${g.home} ${g.hs}${g.odds && g.odds.ou ? ` (total ${g.hs + g.as} vs ${g.odds.ou})` : ''}`).join(' | ') : 'none in data'}`);
 // score estimate (avg of offense PF season/last 4 and opponent PA season/last 4, ±1 home) and the backtested rules (2025-26)
 const est = (t, o2, h) => (stat(t, 'pts', 'off') + stat(t, 'pts', 'off', 4) + stat(o2, 'pts', 'def') + stat(o2, 'pts', 'def', 4)) / 4 + (h ? 1 : -1);
 const eA = est(AWAY, HOME, 0), eH = est(HOME, AWAY, 1), badWx = !wx.indoor && ((wx.wind ?? 0) >= 15 || (wx.precip ?? 0) >= 2);
