@@ -39,7 +39,9 @@ The user sends prop lines (screen recordings/screenshots of a betting app) and a
    pass attempts/completions, rush attempts, passing yards or rush+rec yards. TD Unders are a proven edge (TDs went
    Over 27% vs 34% priced); reception and passing-yard Overs beat their prices this season (56% / 60%).
 6. Role changes (starter out for 2+ games) are under-weighted by the model — skip that team's backfield/role props
-   unless the market agrees. Big favorites' lead backs are Over candidates, not Under.
+   unless the market agrees. Big favorites' lead backs are Over candidates, not Under — even when the model says Under
+   (wk15: Corum 149, Walker 113 vs worsening run defenses). Underdog-RB carry Unders need the dog to trail; skip them
+   when the dog's defense can keep it close (NE beat KC as a 10.5-pt dog; Stevenson 23 carries).
    Game script: 6+ pt favorites run ~3 more times and pass ~2 fewer than usual (more vs a bottom-5 run defense; SEA ran
    41, threw 14 vs DAL in wk13) — play the lead back's TD/rush+rec, not stacked QB/WR passing Overs.
 8. Backtested on 2025-26 (matchup-report prints these): the team's implied total drives TDs, not the opponent's
