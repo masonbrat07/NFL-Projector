@@ -20,6 +20,8 @@ No build step, no dependencies. Pushing to `main` deploys in ~1–2 minutes.
 
 ## Betting picks (NFL only) — do this every time, without being asked
 The user sends prop lines (screen recordings/screenshots of a betting app) and asks for picks. NFL only; no NBA picks.
+User preference (wk16): don't recommend "no TD" (anytime-TD Unders) on lead/starting RBs or WR1s — one TD sinks them and
+they went 1-5 on Christmas. TD Unders are still fine on QB pass TDs (by the implied-total rule) and on secondary pass catchers if asked.
 1. Refresh data (`node scripts/update-data.mjs`) and check ESPN's injury report and news for the game; trust the app's
    player list over a stale IR tag until official inactives.
 2. Run `node scripts/matchup-report.mjs AWAY@HOME` and use it: both offenses and both defenses, season and last 4,
