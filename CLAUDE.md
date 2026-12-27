@@ -43,7 +43,9 @@ they went 1-5 on Christmas. TD Unders are still fine on QB pass TDs (by the impl
 6. Role changes (starter out for 2+ games) are under-weighted by the model — skip that team's backfield/role props
    unless the market agrees. Big favorites' lead backs are Over candidates, not Under — even when the model says Under
    (wk15: Corum 149, Walker 113 vs worsening run defenses). Underdog-RB carry Unders need the dog to trail; skip them
-   when the dog's defense can keep it close (NE beat KC as a 10.5-pt dog; Stevenson 23 carries).
+   when the dog's defense can keep it close (NE beat KC as a 10.5-pt dog; Stevenson 23 carries). Wk14-16 tally: carry
+   Unders on underdog lead backs went 3-3 (Stevenson, Jeanty, Croskey-Merritt 23 carries in a WSH upset lost) — skip them;
+   carry Unders on QBs (Allen, Darnold, Milton, DeVito) and split/secondary backs (Charbonnet, Mason) went 7-0 — keep those.
    Game script: 6+ pt favorites run ~3 more times and pass ~2 fewer than usual (more vs a bottom-5 run defense; SEA ran
    41, threw 14 vs DAL in wk13) — play the lead back's TD/rush+rec, not stacked QB/WR passing Overs.
 8. Backtested on 2025-26 (matchup-report prints these): the team's implied total drives TDs, not the opponent's
