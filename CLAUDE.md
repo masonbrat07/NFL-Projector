@@ -46,6 +46,8 @@ they went 1-5 on Christmas. TD Unders are still fine on QB pass TDs (by the impl
    when the dog's defense can keep it close (NE beat KC as a 10.5-pt dog; Stevenson 23 carries). Wk14-16 tally: carry
    Unders on underdog lead backs went 3-3 (Stevenson, Jeanty, Croskey-Merritt 23 carries in a WSH upset lost) — skip them;
    carry Unders on QBs (Allen, Darnold, Milton, DeVito) and split/secondary backs (Charbonnet, Mason) went 7-0 — keep those.
+   Wk16: QB rushing-yard Overs went 1-4 (Love, Darnold, Mendoza) — skip unless the QB is a true runner; QB carry Overs
+   on mobile QBs (Lawrence, Mahomes) were fine. The favored-lead-back Over needs a clear lead back (Tuten 15 / Dobbins 13 split lost).
    Game script: 6+ pt favorites run ~3 more times and pass ~2 fewer than usual (more vs a bottom-5 run defense; SEA ran
    41, threw 14 vs DAL in wk13) — play the lead back's TD/rush+rec, not stacked QB/WR passing Overs.
 8. Backtested on 2025-26 (matchup-report prints these): the team's implied total drives TDs, not the opponent's
